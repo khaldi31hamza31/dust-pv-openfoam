@@ -1,0 +1,25 @@
+#!/bin/sh
+cd "${0%/*}" || exit                                # Run from this directory
+. ${WM_PROJECT_DIR:?}/bin/tools/RunFunctions        # Tutorial run functions
+#------------------------------------------------------------------------------
+
+##---------------- serial computations -------------------------------------
+
+runApplication  blockMesh
+runApplication  $(getApplication) 
+
+##---------------- parallel computations -------------------------------------
+
+# runApplication blockMesh
+# runApplication decomposePar
+
+# Set the initial fields
+# restore0Dir -processor
+
+# runParallel $(getApplication)
+# runApplication reconstructPar
+
+##--------------- postprocessing -------------------------------------------
+simpleFoam -postProcess -func wallShearStress
+simpleFoam -postProcess -func yPlus
+# ----------------------------------------------------------------- end-of-file
