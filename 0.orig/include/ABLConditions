@@ -1,0 +1,17 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  4.1                                   |
+|   \\  /    A nd           | Web:      www.OpenFOAM.org                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+
+
+Uref                6.43;  // (u*0/kappa)*ln((Zref+z0)/z0)
+Zref                 10.6; // L/sqrt(ln(L/z0)) which separate the middle and upper layer (Herrmann 2008), L=33
+zDir                 (0 1 0);
+flowDir              (1 0 0);
+z0                   uniform 0.002; //u*0=0.3
+d                    uniform 0.0;
+
+// ************************************************************************* //
