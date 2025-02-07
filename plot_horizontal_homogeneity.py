@@ -9,7 +9,7 @@ import csv
 # Nb : the command is based on file (case directory)/system/sampleDict
 
 # inlet velocity data
-f = open("inlet_profile_U.xy", "r")
+f = open("inlet_U.xy", "r")
 lines = f.read().split("\n") # "\r\n" if needed
 
 nbpts = len(lines)
@@ -25,7 +25,7 @@ for line in lines:
         i = i + 1
 
 # outlet velocity data
-f = open("outlet_profile_U.xy","r")
+f = open("outlet_U.xy","r")
 lines = f.read().split("\n") # "\r\n" if needed
 
 nbpts = len(lines)
@@ -42,7 +42,7 @@ for line in lines:
 
 
 # inlet epsilon data
-f = open("inlet_profile_epsilon_k.xy", "r")
+f = open("inlet_epsilon_k.xy", "r")
 lines = f.read().split("\n") # "\r\n" if needed
 
 nbpts = len(lines)
@@ -59,7 +59,7 @@ for line in lines:
 
 
 # outlet epsilon data
-f = open("outlet_profile_epsilon_k.xy", "r")
+f = open("outlet_epsilon_k.xy", "r")
 lines = f.read().split("\n") # "\r\n" if needed
 
 nbpts = len(lines)
@@ -76,7 +76,7 @@ for line in lines:
 
 
 # inlet k data
-f = open("inlet_profile_epsilon_k.xy", "r")
+f = open("inlet_epsilon_k.xy", "r")
 lines = f.read().split("\n") # "\r\n" if needed
 
 nbpts = len(lines)
@@ -92,7 +92,7 @@ for line in lines:
         i = i + 1
 
 # outlet k data
-f = open("outlet_profile_epsilon_k.xy", "r")
+f = open("outlet_epsilon_k.xy", "r")
 lines = f.read().split("\n") # "\r\n" if needed
 
 nbpts = len(lines)

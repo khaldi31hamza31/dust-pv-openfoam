@@ -20,8 +20,8 @@ libs ("libsampling.so");
 fields
 (
     U
-    k
-    epsilon
+    // k
+    // epsilon
 );
 
 
@@ -34,13 +34,13 @@ setConfig
 
 sets
 (
-    inlet_profile
+    inlet
     {
         $setConfig;
         start (-59 $y1 $z);
         end   (-59 $y2 $z);
     }
-    outlet_profile
+    outlet
     {
         $setConfig;
         start (149 $y1 $z);
