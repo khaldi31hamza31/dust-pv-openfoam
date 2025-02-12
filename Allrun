@@ -21,6 +21,5 @@ runApplication  $(getApplication)
 # runApplication reconstructPar
 
 ##--------------- postprocessing -------------------------------------------
-simpleFoam -postProcess -func wallShearStress
-simpleFoam -postProcess -func yPlus
+simpleFoam -postProcess -func sampleDict
 # ----------------------------------------------------------------- end-of-file
